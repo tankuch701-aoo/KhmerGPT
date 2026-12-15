@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081a35">
+  <meta name="description" content="Download the latest app version.">
+  <title>Download — My App</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app-config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img src="assets/app-icon.png" alt="App icon" class="brand-icon">
+      <span data-app-name>My App</span>
+    </a>
+    <nav class="header-actions" aria-label="Main navigation">
+      <a class="nav-link" href="index.html" data-i18n="navHome">Home</a>
+      <a class="nav-link active" href="download.html" data-i18n="navDownload">Download</a>
+      <div class="language-switch" aria-label="Language">
+        <button type="button" class="lang-button active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-button" data-lang="km" aria-pressed="false">ខ្មែរ</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="download-main">
+    <a href="index.html" class="back-link"><span aria-hidden="true">←</span> <span data-i18n="backHome">Back to home</span></a>
+    <section class="download-card">
+      <span class="eyebrow"><span class="status-dot"></span><span data-i18n="officialDownload">OFFICIAL DOWNLOAD</span></span>
+      <div class="download-icon-wrap"><img src="assets/app-icon.png" alt="App icon" class="download-icon"></div>
+      <h1 data-app-name>My App</h1>
+      <p class="download-description" data-i18n="downloadDescription">Download the latest available version below.</p>
+      <div class="version-panel">
+        <span data-i18n="versionLabel">APP VERSION</span>
+        <strong data-app-version>1.7.8</strong>
+        <span class="current-label"><span class="status-dot"></span><span data-i18n="currentVersion">Current version</span></span>
+      </div>
+      <a class="button button-primary download-button" id="download-button" href="#" rel="noopener">
+        <span class="download-symbol" aria-hidden="true">↓</span>
+        <span data-i18n="downloadNow">Download now</span>
+      </a>
+      <p id="download-message" class="download-message" role="status" aria-live="polite"></p>
+      <p class="download-footnote" data-i18n="downloadFootnote">Only download app files from a source you trust.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer download-footer">
+    <a class="brand footer-brand" href="index.html"><img src="assets/app-icon.png" alt="" class="brand-icon"><span data-app-name>My App</span></a>
+    <p>© <span id="current-year"></span> <span data-app-name>My App</span>. <span data-i18n="footerRights">All rights reserved.</span></p>
+  </footer>
+</body>
+</html>

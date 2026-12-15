@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081a35">
+  <meta name="description" content="App information and official download page.">
+  <title>My App — Official Website</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app-config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img src="assets/app-icon.png" alt="App icon" class="brand-icon">
+      <span data-app-name>My App</span>
+    </a>
+    <nav class="header-actions" aria-label="Main navigation">
+      <a class="nav-link active" href="index.html" data-i18n="navHome">Home</a>
+      <a class="nav-link" href="download.html" data-i18n="navDownload">Download</a>
+      <div class="language-switch" aria-label="Language">
+        <button type="button" class="lang-button active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-button" data-lang="km" aria-pressed="false">ខ្មែរ</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">OFFICIAL APP WEBSITE</span></span>
+        <h1><span data-i18n="heroTitleA">Your app.</span><br><span class="gradient-text" data-i18n="heroTitleB">Ready to download.</span></h1>
+        <p class="hero-description" data-config-description></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="download.html"><span data-i18n="getApp">Get the app</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#about" data-i18n="learnMore">Learn more</a>
+        </div>
+        <div class="version-note"><span data-i18n="latestVersion">Latest version</span><strong data-app-version>1.7.8</strong></div>
+      </div>
+      <div class="hero-art" aria-label="App icon preview">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="icon-frame"><img src="assets/app-icon.png" alt="App icon"></div>
+        <div class="floating-tag"><span class="tag-check">✓</span><span data-i18n="readyTag">Ready to install</span></div>
+      </div>
+    </section>
+
+    <section class="info-section" id="about">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="aboutEyebrow">ABOUT THE APP</span>
+        <h2 data-i18n="aboutTitle">Everything you need, in one place.</h2>
+        <p data-config-short-info></p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="card-icon">✦</div>
+          <h3 data-i18n="cardOneTitle">Easy access</h3>
+          <p data-i18n="cardOneBody">Find the app information and download link in one simple website.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">⇧</div>
+          <h3 data-i18n="cardTwoTitle">Latest version</h3>
+          <p data-i18n="cardTwoBody">Check the displayed version before downloading an update.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">文</div>
+          <h3 data-i18n="cardThreeTitle">Two languages</h3>
+          <p data-i18n="cardThreeBody">Switch between English and Khmer whenever you need.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="download-banner">
+      <div>
+        <span class="eyebrow" data-i18n="readyEyebrow">READY WHEN YOU ARE</span>
+        <h2 data-i18n="readyTitle">Get the latest app version.</h2>
+        <p data-i18n="readyBody">Visit the download page to see the app icon, version, and download button.</p>
+      </div>
+      <a class="button button-light" href="download.html"><span data-i18n="goToDownload">Go to download</span><span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><img src="assets/app-icon.png" alt="" class="brand-icon"><span data-app-name>My App</span></a>
+    <p>© <span id="current-year"></span> <span data-app-name>My App</span>. <span data-i18n="footerRights">All rights reserved.</span></p>
+  </footer>
+</body>
+</html>
