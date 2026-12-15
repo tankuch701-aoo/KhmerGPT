@@ -6,9 +6,9 @@
   4) Replace assets/app-icon.png with your new icon whenever needed.
 */
 window.APP_CONFIG = {
-  appName: "My App",
+  appName: "KhmerGPT",
   version: "1.7.8",
-  downloadUrl: "PASTE_YOUR_GITHUB_DOWNLOAD_URL_HERE",
+  downloadUrl: "https://github.com/tankuch701-aoo/Subject-the-solver.apk/releases/latest/download/app-release.apk",
   description: {
     en: "Get the latest version of the app from the official download page.",
     km: "ទាញយកកំណែចុងក្រោយបំផុតរបស់កម្មវិធីពីទំព័រទាញយកផ្លូវការ។"
