@@ -1,20 +1,23 @@
 /*
-  EDIT THIS FILE WHEN YOU RELEASE A NEW VERSION.
-  1) Change appName if you want a different app title.
-  2) Change version for each update.
-  3) Paste the DIRECT GitHub download URL for your APK into downloadUrl.
-  4) Replace assets/app-icon.png with your new icon whenever needed.
+  APP SETTINGS — edit this file when you publish an update.
+  - appName: the name displayed across the website
+  - version: the version shown on the website
+  - downloadUrl: the APK download URL
+  - releasePageUrl: GitHub release page shown as a backup link
+  - Replace assets/app-icon.png to change the app icon
 */
 window.APP_CONFIG = {
-  appName: "KhmerGPT",
+  appName: "Subject the Solver",
   version: "1.7.8",
+  versionCode: "16",
   downloadUrl: "https://github.com/tankuch701-aoo/Subject-the-solver.apk/releases/latest/download/app-release.apk",
+  releasePageUrl: "https://github.com/tankuch701-aoo/Subject-the-solver.apk/releases/latest",
   description: {
-    en: "Get the latest version of the app from the official download page.",
-    km: "ទាញយកកំណែចុងក្រោយបំផុតរបស់កម្មវិធីពីទំព័រទាញយកផ្លូវការ។"
+    en: "Get the latest Subject the Solver app for Android.",
+    km: "ទាញយកកម្មវិធី Subject the Solver ជំនាន់ចុងក្រោយសម្រាប់ Android។"
   },
   shortInfo: {
-    en: "A simple place to find app information and the latest download.",
-    km: "កន្លែងងាយស្រួលសម្រាប់មើលព័ត៌មានកម្មវិធី និងទាញយកកំណែថ្មីបំផុត។"
+    en: "Official app information, version details, and the latest Android download.",
+    km: "ព័ត៌មានកម្មវិធីផ្លូវការ ព័ត៌មានអំពីកំណែ និងតំណទាញយក Android ចុងក្រោយ។"
   }
 };
